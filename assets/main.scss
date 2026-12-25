@@ -1,0 +1,17 @@
+---
+---
+@import "minima";
+
+// Wide tables scroll on their own, not the whole page.
+.post-content table {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+  border: 0; // the cells draw their own borders
+}
+
+.post-content blockquote {
+  font-size: 16px;
+  letter-spacing: normal;
+}
